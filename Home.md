@@ -8,7 +8,7 @@
 - Added new lightsaber hilts
 - Added new sitting animations and proximity prompts to chairs and the tribunal room
 
->>Remakes<<
+>Remakes
 - Remade the Temple Guard helmet
 - Remade the saber system
 - Remade the saber interface

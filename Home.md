@@ -1,9 +1,15 @@
 ------------ Update 1.0 ------------
 
-- Remade the whole saber system
+- Added a new galaxy map/hub
+- Added a tournament map for events
 - Added a SideGUI
-- Remade the Temple Guard helmet
 - Added new 
+- Added saber benches
+- Added new lightsaber hilts
+- Added new sitting animations and proximity prompts to chairs and the tribunal room
 
 >>Remakes<<
 - Remade the Temple Guard helmet
+- Remade the saber system
+- Remade the saber interface
+- Remade the saber animations

@@ -3,7 +3,6 @@
 - Added a new galaxy map/hub
 - Added a tournament map for events
 - Added a SideGUI
-- Added new 
 - Added saber benches
 - Added new lightsaber hilts
 - Added new sitting animations and proximity prompts to chairs and the tribunal room
@@ -13,3 +12,4 @@
 - Remade the saber system
 - Remade the saber interface
 - Remade the saber animations
+- Remade the playerlist/leaderboard

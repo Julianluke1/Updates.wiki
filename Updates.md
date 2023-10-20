@@ -10,12 +10,12 @@
 - Added a emote wheel (B)
 - Added a new walking, running, jumping and falling animation
 
-**>Remakes**
+>**Remakes**
 - Remade the Temple Guard helmet
 - Remade the saber system
 - Remade the saber interface
 - Remade the saber animations
 - Remade the playerlist/leaderboard
 
-**>Bugfixes**
+>**Bugfixes**
 - Fixed the saber autostack bug

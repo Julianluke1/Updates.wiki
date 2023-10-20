@@ -1,4 +1,4 @@
-[Updates](Updates)**------------ Update 1.0 ------------**
+**------------ Update 1.0 ------------**
 
 - Added a new galaxy map/hub
 - Added a tournament map for events

@@ -8,7 +8,7 @@
 - Added new sitting animations and proximity prompts to chairs and the tribunal room
 - Added a radial backpack (V)
 - Added a emote wheel (B)
-- Added a new walking, running, jumping and falling animation
+- Added a new walking and running
 
 >**Remakes**
 - Remade the Temple Guard helmet

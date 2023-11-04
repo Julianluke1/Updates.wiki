@@ -6,8 +6,8 @@
 - Added saber benches
 - Added new lightsaber hilts
 - Added new sitting animations and proximity prompts to chairs and the tribunal room
-- Added a radial backpack (V)
-- Added a emote wheel (B)
+- Added a radial backpack (H)
+- Added a emote wheel (V)
 - Added a new walking and running
 
 >**Remakes**
